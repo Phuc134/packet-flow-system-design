@@ -1,7 +1,7 @@
 FROM node:22-alpine AS build
 WORKDIR /app
-COPY package*.json ./
-RUN npm ci
+COPY package.json ./
+RUN npm install --package-lock=false
 COPY . .
 RUN npm run build
 FROM nginx:alpine

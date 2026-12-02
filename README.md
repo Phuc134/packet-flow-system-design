@@ -6,7 +6,7 @@ Lộ trình đi từ yêu cầu, sizing, storage, cache, async, reliability, dis
 
 ## Chạy local
 
-- `npm ci`
+- `npm install`
 - `npm test`
 - `npm run build`
 - `npm run dev` rồi mở URL Vite
@@ -21,4 +21,4 @@ Dùng chuột/chạm hoặc keyboard Tab/Enter; layout responsive; có nhãn ari
 
 ## Game skills
 
-Router upstream `gamedev-skills/awesome-gamedev-agent-skills` đã chọn Phaser Core, Puzzle, Level Design, Game UI/UX. Bản sao phù hợp nằm trong `.agents/skills/`; attribution và Apache-2.0 `LICENSE`/`NOTICE` đi kèm. Không đưa router dư thừa vào project.
+Trong quá trình phát triển, agent dùng các skill Phaser Core, Puzzle, Level Design và Game UI/UX từ repo upstream `gamedev-skills/awesome-gamedev-agent-skills`. Skill được gắn trong workspace phục vụ phát triển; image runtime chỉ chứa ứng dụng, còn attribution upstream nằm trong `.agents/skills/NOTICE`.

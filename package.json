@@ -1,1 +1,1 @@
-{"name":"packet-flow-game","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","test":"node --test"},"dependencies":{"phaser":"^4.2.1"},"devDependencies":{"vite":"^7.2.2"}}
+{"name":"packet-flow-game","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","test":"node --test"},"dependencies":{"phaser":"4.2.1"},"devDependencies":{"vite":"7.3.8"}}
