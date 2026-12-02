@@ -1,0 +1,7 @@
+import { levels } from './levels.js';
+export const STORAGE_KEY='packet-flow-v1';
+export function createState(saved=null){return saved&&Number.isInteger(saved.unlocked)?{unlocked:Math.min(levels.length,Math.max(1,saved.unlocked)),completed:Array.isArray(saved.completed)?saved.completed:[],selected:Math.max(0,Math.min(levels.length-1,(saved.unlocked||1)-1))}:{unlocked:1,completed:[],selected:0};}
+export function simulate(level,choice){const option=level.options.find(o=>o.id===choice);if(!option)throw new Error('Lựa chọn không hợp lệ');const stats={...level.baseline};for(const k of Object.keys(stats))stats[k]+=option.delta[k]||0;stats.availability=Math.max(0,Math.min(100,stats.availability));return{option,stats,success:choice===level.answer};}
+export function finishLevel(state,index,success){if(!success)return{...state};const completed=[...new Set([...state.completed,index])].sort((a,b)=>a-b);return{...state,completed,unlocked:Math.max(state.unlocked,Math.min(levels.length,index+2)),selected:Math.min(levels.length-1,index+1)};}
+export function loadState(storage=globalThis.localStorage){try{return createState(JSON.parse(storage.getItem(STORAGE_KEY)));}catch{return createState();}}
+export function saveState(state,storage=globalThis.localStorage){storage.setItem(STORAGE_KEY,JSON.stringify(state));}
