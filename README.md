@@ -1,8 +1,15 @@
 # Packet Flow
 
-Trò chơi web tiếng Việt về System Design, gồm **50 màn trong 10 module**. Mỗi màn đặt một tình huống thực tế, lựa chọn trade-off latency/cost/availability và giải thích đáp án. Tiến độ lưu trên localStorage.
+Trò chơi web tiếng Việt về System Design gồm **50 màn trong 10 module**. Mỗi màn là một bài dựng kiến trúc có mục tiêu cụ thể; người chơi phải đặt component và nối đúng luồng dữ liệu mới mở khóa level tiếp theo. Tiến độ lưu trên localStorage.
 
 Lộ trình đi từ yêu cầu, sizing, storage, cache, async, reliability, distributed systems, scaling, security, observability đến 4 bài thiết kế hệ thống và 1 capstone xử lý sự cố.
+
+## Chơi mỗi màn
+
+- Kéo component từ palette vào workspace hoặc click để thêm; kéo node để sắp xếp.
+- Bấm **Nối khối**, chọn node nguồn rồi node đích.
+- Hoặc gõ lệnh: `add cache`, `connect api cache`, `remove cache-1`, `clear` (hỗ trợ `thêm`, `nối`, `xóa`).
+- Bấm **Kiểm tra hệ thống** để xem component/kết nối còn thiếu; dựng đúng kiến trúc mới mở level.
 
 ## Chạy local
 
